@@ -170,23 +170,20 @@ ul {
   transform: translateY(-2px);
 }
 
-.store-badge svg {
+.store-badge svg,
+.store-badge-img {
   display: block;
   height: 46px;
   width: auto;
 }
 
-.store-badge-soon {
-  opacity: 0.72;
-  cursor: default;
+.store-badge-play {
+  height: 68px;
+  margin: -10px -12px;
 }
 
-.store-badge-soon:hover {
-  transform: none;
-}
-
-.store-badges-cta .store-badge svg rect {
-  fill: #111;
+.store-badge-apple {
+  height: 46px;
 }
 
 /* ——— Header / Nav ——— */
